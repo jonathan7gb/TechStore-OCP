@@ -1,0 +1,1 @@
+A classe CalculadoraDeDesconto precisa ser modificada sempre que um novo tipo de desconto é criado, porque ela depende de if/else para decidir qual lógica aplicar. Isso quebra o OCP, pois o código central não está fechado para modificação — qualquer regra nova obriga a alterar a classe existente.
